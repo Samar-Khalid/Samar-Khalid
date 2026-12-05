@@ -1,5 +1,5 @@
 <h1 align="center">👋 Samar Khalid Zidan</h1>
-<h3 align="center">Teaching Assistant · Python Developer · AI Engineer · M.Sc. CS Candidate</h3>
+<h3 align="center">Teaching Assistant · AI &amp; Python Developer · Data Science · Postgraduate Student</h3>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/smar-5alid"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white"></a>
@@ -12,16 +12,16 @@
 
 ### About Me
 
-Currently a Teaching Assistant at the **Faculty of Computers and Information, Ain Shams University**, and an M.Sc. Computer Science candidate at **Ain Shams University**. Formerly an AI Engineer at **N.Fert** (AI-powered manufacturing solutions) and a Teaching Assistant at **AlRyada University**. B.Sc. GPA **3.6/4.0** — **Sadat City University**.
+Currently a Teaching Assistant at the **Faculty of Computers and Information, Ain Shams University**, undertaking postgraduate studies in **Data Science** at **Menoufia University**, with research on LLM-based ambiguity detection in NL2SQL systems. Previously an **AI & Python Developer** at **N.Fert** (AI-powered manufacturing solutions) and a Teaching Assistant at **AlRyada University**. B.Sc. GPA **3.6/4.0** — **Sadat City University**.
 
 - 👨‍🏫 Mentored **1000+** learners in AI/ML/Data Science
-- 📺 **2 TV appearances** (Future of Egypt & Egyptian National TV)
-- 🏆 **11+ certifications** — AWS, ITI, Huawei, Google, IBM, Meta, DataCamp
-- 🎯 **96%** graduation project (Deepfake Detection)
+- 📺 **3 TV appearances** (Egyptian National TV, Future of Egypt & Tahya Misr)
+- 🏆 **13 certifications** — AWS, ITI, Huawei, DataCamp, Meta, ECPC, Hash Code, Mahara Tech
+- 🎯 **96%** graduation project — [DeepTruth Deepfake Detection](https://github.com/Samar-Khalid/DeepTruth-Deepfake-Detection)
 
 ---
 
-### 🔬 Featured Research — M.Sc. Paper 1
+### 🔬 Featured Research — Postgraduate Paper 1
 
 **Detecting Ambiguity Before SQL Generation** — an operational taxonomy and baseline evaluation for ambiguity in NL2SQL questions.
 
@@ -43,9 +43,9 @@ Currently a Teaching Assistant at the **Faculty of Computers and Information, Ai
 
 <p align="center">
   <img src="https://img.shields.io/badge/Teaching%20Assistant-Ain%20Shams%20University-2ea44f?style=flat-square" alt="Teaching Assistant at Ain Shams University - current">
-  <img src="https://img.shields.io/badge/M.Sc.%20CS%20candidate-Ain%20Shams%20University-3b4a5c?style=flat-square" alt="M.Sc. CS candidate at Ain Shams University">
+  <img src="https://img.shields.io/badge/Postgraduate%20Studies-Data%20Science%2C%20Menoufia%20University-3b4a5c?style=flat-square" alt="Postgraduate studies in Data Science at Menoufia University">
   <img src="https://img.shields.io/badge/B.Sc.%20GPA%203.6%2F4.0-Sadat%20City%20University-6f42c1?style=flat-square" alt="B.Sc. GPA 3.6/4.0 from Sadat City University">
-  <img src="https://img.shields.io/badge/Former%20AI%20Engineer-N.Fert-0077B5?style=flat-square" alt="Former AI Engineer at N.Fert">
+  <img src="https://img.shields.io/badge/Former%20AI%20%26%20Python%20Developer-N.Fert-0077B5?style=flat-square" alt="Former AI & Python Developer at N.Fert">
 </p>
 
 ---
