@@ -12,10 +12,10 @@
 
 ### About Me
 
-Currently a Teaching Assistant at the **Faculty of Computers and Information, Ain Shams University**, undertaking postgraduate studies in **Data Science** at **Menoufia University**, with research on LLM-based ambiguity detection in NL2SQL systems. Previously an **AI & Python Developer** at **N.Fert** (AI-powered manufacturing solutions) and a Teaching Assistant at **AlRyada University**. B.Sc. GPA **3.6/4.0** — **Sadat City University**.
+Currently a Teaching Assistant at the **Faculty of Computers and Information, Ain Shams University**, undertaking postgraduate studies in **Data Science** at **Menoufia University** (Pre-Master completed, master's thesis in progress), with research on LLM-based ambiguity detection in NL2SQL systems. Previously an **AI & Python Developer** at **N.Fert** (AI-powered manufacturing solutions) and a Teaching Assistant at **AlRyada University**. B.Sc. GPA **3.6/4.0** — **Sadat City University**.
 
 - 👨‍🏫 Mentored **1000+** learners in AI/ML/Data Science
-- 📺 **3 TV appearances** (Egyptian National TV, Future of Egypt & Tahya Misr)
+- 📺 **2 TV appearances** (Future of Egypt & Tahya Misr)
 - 🏆 **13 certifications** — AWS, ITI, Huawei, DataCamp, Meta, ECPC, Hash Code, Mahara Tech
 - 🎯 **96%** graduation project — [DeepTruth Deepfake Detection](https://github.com/Samar-Khalid/DeepTruth-Deepfake-Detection)
 
