@@ -16,7 +16,7 @@ Currently a Teaching Assistant at the **Faculty of Computers and Information, Ai
 
 - 👨‍🏫 Mentored **1000+** learners in AI/ML/Data Science
 - 📺 **2 TV appearances** (Future of Egypt & Tahya Misr)
-- 🏆 **14 certifications** — AWS, ITI, Huawei, DataCamp, Meta, ECPC, Hash Code, Mahara Tech
+- 🏆 **11 certifications** — AWS, ITI, Huawei, DataCamp, Meta, ECPC, Hash Code
 - 🎯 **96%** graduation project — [DeepTruth Deepfake Detection](https://github.com/Samar-Khalid/DeepTruth-Deepfake-Detection)
 
 ---
